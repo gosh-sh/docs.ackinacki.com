@@ -108,6 +108,14 @@ This is expected for a new Funding Account. DEX.DO deploys the account after it 
 
 <details>
 
+<summary><strong>What should I do if my crypto payment needs review?</strong></summary>
+
+If the dashboard says your crypto payment needs review, select **Contact support** on the purchase screen and share the **Invoice ID** shown there.
+
+</details>
+
+<details>
+
 <summary><strong>Where can I see my Trading Wallet transactions and refunds?</strong></summary>
 
 Open **Spendable balance** in the lower-left corner of the dashboard and click the **Trading wallet** balance. **Activity** shows recent transactions, including deposits, transfers, funds reserved for purchases, collateral, and refunds.
@@ -179,7 +187,7 @@ After the previous deal settles, any remaining funds return to your **Trading Wa
 
 <summary><strong>How do I send my first request after buying a model?</strong></summary>
 
-1. Open **Inference keys**. Select **All current and future models** or the key for the model you bought, then click **Copy** next to the key.
+1. Open **Inference keys**. On a new account, select the **All current and future models** key created with your first purchase. If you already have keys, select an active one that includes your model. Click **Copy** next to **API key**.
 2. Use the key to configure [Codex CLI](documentation/how-to-set-up-codex-cli.md) or [Codex Desktop](documentation/how-to-set-up-codex-desktop.md).
 3. Open **Pools** and expand your model. Once at least one slot shows **Ready**, send a prompt from your configured client.
 
@@ -219,7 +227,10 @@ Each slot is a connection through which DEX.DO can send requests to a seller for
 
 <summary><strong>Can I use multiple purchased models with one API key?</strong></summary>
 
-Yes. In **Inference keys**, select **All current and future models** for a shared key that covers your current and future model purchases. For access to just one model, select that model’s key. Both options work with Codex CLI and Codex Desktop.
+Yes. In **Inference keys**, you can use either kind of key with Codex CLI or Codex Desktop.
+
+* **Shared key.** On a new account, your first purchase creates a key labeled **All current and future models**. Use the same key for additional models once they are ready.
+* **Restricted key.** To give an application access only to certain models, select **Create API key** → **Selected models** and choose them. Later purchases keep this selection. To update it, open the key and select **Edit models**.
 
 If you already have an order for the model you’re buying, see [what happens when you buy the same model again](#what-happens-to-my-unused-tokens-if-i-buy-the-same-model-again).
 
@@ -232,7 +243,7 @@ If you already have an order for the model you’re buying, see [what happens wh
 Open **Inference keys**, select an active API key, and scroll to **Usage**.
 
 * **Remaining** shows the SHELL available for inference requests.
-* **Total tokens** includes tokens read from and written to the cache.
+* **Total tokens** includes **Uncached input tokens**, **Output tokens**, **Cache read tokens**, and **Cache write tokens**. Each count is shown separately, so you can see how much of your usage came from reading or writing cached input.
 * **Cost** shows the SHELL spent over the selected period.
 
 You can view requests, tokens, and costs for today or for all time, and see a breakdown by model or day. Click **Refresh** to update the statistics.
@@ -255,6 +266,9 @@ To run another test, the slot must be **Ready** and have an active deal. Click *
 
 Keep your API key on your backend. Have users sign in to your app, then use a backend proxy to check each user’s permissions, forward authorized requests to markets.dex.do with your key, and return the model’s response.
 
-By default, each model slot supports **up to two concurrent requests** across all users sharing that slot. A streaming request uses one of those spots until its response ends. Idle sessions do not count toward the limit.
+{% hint style="info" %}
+To see how many requests a slot can handle at the same time, open **Pools**, expand the model, and read **Max concurrency** for that slot. You can also find it under **Connection details**. \
+All users whose requests go through the same slot share this limit. Idle sessions do not count toward it. A streaming request occupies one spot until the response ends.
+{% endhint %}
 
 </details>
