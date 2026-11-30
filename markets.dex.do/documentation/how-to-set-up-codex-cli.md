@@ -68,7 +68,7 @@ Start Codex with the DEX.DO profile.
 codex -p dexdo-6-1-sol
 ```
 
-Send a short prompt and verify that the model responds.
+Open **Pools** on markets.dex.do and expand your model. When at least one slot shows **Ready**, send a short prompt in Codex CLI. If the model is unavailable, check that your key is **Active** in **Inference keys** and that its **Models** list includes the model ID from your CLI profile.
 
 To select a different model at startup, pass its identifier with the `-m` flag.
 

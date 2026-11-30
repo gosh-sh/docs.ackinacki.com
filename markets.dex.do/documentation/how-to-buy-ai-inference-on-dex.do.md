@@ -18,7 +18,7 @@ Go to [markets.dex.do](https://markets.dex.do/), click **Sign in**, and choose a
 {% step %}
 ## Choose a model and an offer
 
-In the left sidebar, open **Markets**. It lists every model with tokens on offer, its market price per tick, and its volume.
+In the left sidebar, open **Markets**. Look for a model whose **Status** shows an amount such as **5M on offer**. This means 5 million tokens are listed for sale. **No offers now** means there are currently no offers to buy. **No trades yet** means the market has no recorded trades. If you see **Reading…**, wait for the order book to load. If it shows **Could not read the book**, refresh the list.
 
 ![Markets list on DEX.DO](../../.gitbook/assets/dex-do-buy-markets.png)
 {% endstep %}
@@ -70,13 +70,13 @@ Check the amount: **400 SHELL ($4)**, what you get, and the total. VAT is added 
 {% endstep %}
 
 {% step %}
-Enter your card details on Stripe Checkout and complete the payment.
+While the panel shows **Waiting for your payment**, complete the payment in Stripe Checkout. If you see **Checkout closed** after submitting a payment, refresh the purchase status before starting another checkout.
 
 ![Example card checkout form](../../.gitbook/assets/.gitbookassetscard-checkout.png)
 {% endstep %}
 
 {% step %}
-Wait while DEX.DO buys your SHELL. The page shows each step: **Paying on Stripe**, **Delivering SHELL to your gosh.ai account**, **Creating your funding account**, and **Adding SHELL to dexdo-buy**. This can take a few minutes.
+After payment, allow a few minutes for **Preparing your gosh.ai account**, **Delivering SHELL to your gosh.ai account**, and **Adding SHELL to dexdo-buy**. On your first purchase, you may also see **Creating your funding account**. If the panel shows **Purchase needs attention**, follow the action it offers. For example, **Retry the transfer** resumes a transfer after payment. If the panel asks you to contact support, include the **Purchase ID**.
 
 {% hint style="info" %}
 The default name for your **Funding Account** is `dexdo-buy`
@@ -123,7 +123,7 @@ At this stage, the **Funding Account** has not yet been deployed, so its address
 {% endstep %}
 
 {% step %}
-Once the whole amount has arrived, DEX.DO sets up your main wallet, creates your Funding Account **dexdo-buy**, and transfers the available balance to it.
+If setup is waiting for more SHELL, click **Refresh balance** and check the amount still due before sending more. Once the full amount arrives, DEX.DO sets up your main wallet, creates your Funding Account **dexdo-buy**, and transfers the available balance to it.
 
 <img src="../../.gitbook/assets/dex-do-buy-deposit-setup.png" alt="Setting up the main wallet and the Funding Account" width="560">
 {% endstep %}
@@ -136,6 +136,8 @@ When **Ready** appears, click **Back to buying ticks**.
 {% endstepper %}
 
 Your Funding Account balance is shown in **Spendable balance** in the lower-left corner. Open it to see your Trading Wallet and Funding Accounts.
+
+In **All funding accounts**, an active account is available for payment and normally has no status badge. During **Setting up**, **Adding funds**, or **Withdrawing**, wait for the operation to finish. If the account shows **Unreachable** or **On hold**, refresh the list and check the account on gosh.ai before using it to pay.
 
 {% hint style="info" %}
 To add funds later, select **All funding accounts**.\
@@ -156,17 +158,15 @@ Click **Create request**. DEX.DO creates a Trading Wallet when you make your fir
 
 <img src="../../.gitbook/assets/dex-do-buy-create-request.png" alt="Purchase request showing the amount, the price, the order total, and the wallet deploy line" width="375">
 
-The panel shows the purchase step by step: **Creating the request**, **Paying from dexdo-buy**, **Queued for the model**, and **Setting up the model**. You can close the panel — the purchase carries on, and you can follow it in **Orders**.
+The purchase continues if you close the panel. **Payment pending** means the transfer is awaiting confirmation. During **Queued for the model**, **Funding the purchase**, or **Setting up the model**, you can follow progress in **Payment History**.
 
 <img src="../../.gitbook/assets/dex-do-buy-buying-ticks.png" alt="Progress of a tick purchase" width="375">
 
-When **Ticks bought** appears, the model is ready. Click **Continue to API key**, or wait a few seconds for it to open by itself.
+When **Ticks bought** appears, click **Continue to API keys**. If you see **Some slots are ready**, you can already use the model through the ready slots. Open **Pools** and expand the model to see them.
 
 <img src="../../.gitbook/assets/dex-do-buy-ticks-bought.png" alt="Ticks bought: the model, the ticks, the price, and what was paid" width="375">
 
-Wait for the status to change to **Serving** with a green indicator. If the request stays **Pending**, [contact support via chat](https://t.me/c/3819653418/3477).
-
-![Model order with Serving status](../../.gitbook/assets/.gitbookassetsorder-serving.png)
+In **Payment History**, a successful purchase shows **Successfully paid**. If it shows **On hold**, open it and check the reason. Under **Transfer**, **confirming** means the transfer is awaiting confirmation, **confirmed** means it went through, and **Not needed** means this purchase required no transfer. If the transfer shows **On hold**, check **Transfer reason**. If you need help, share the **Request ID** with [support](https://t.me/c/3819653418/3477).
 
 {% hint style="info" %}
 DEX.DO uses funds from your Funding Account to top up the **Trading balance** and **Fuel balance**. DEX.DO deducts the funds for model access immediately. You can check your balances in **Spendable balance**.
@@ -207,7 +207,7 @@ Open **Inference keys** in the dashboard and select the active API key you want 
 After you purchase access to a model, the dashboard automatically tests each new seller connection once the slot is ready. \
 You can view the result or run another test from the **Pools** page.
 
-1. Open Pools and expand the model you purchased access to. Find the slot you want to check. Under **Seller status and** click **Connection details**
+1. Open **Pools** and expand the model you purchased access to. Find the slot you want to check. Under **Seller status**, click **Connection details**.
 
 <figure><img src="../../.gitbook/assets/Open Connection details on the Pools page.jpg" alt=""><figcaption><p>Open Connection details on the Pools page</p></figcaption></figure>
 
@@ -228,19 +228,10 @@ You can view the result or run another test from the **Pools** page.
 
 ## How can a buyer close an order?
 
-If the seller stops responding, you can close your order by following these steps:
+If a seller stops responding, you can stop the deal for the affected slot.
 
-1. Go to **Orders** in the left-hand menu.
-2. Open the order you want to close.
-3. Click **Stop order** at the bottom of the panel.
-4. Review the closing conditions and click **Stop order** again to confirm.
+1. Open **Pools**, expand the model, and find the slot you want to stop.
+2. Click **Stop deal**. Review the settlement message and click **Stop deal** again to confirm. The button appears for slots with a deal eligible to be stopped.
+3. When **Stop requested** appears, refresh **Pools** to follow the closure. The slot shows **Closing** while its deal is closing and **Deal closed** once it has finished.
 
-The order status will change to **Closing**. Click **Refresh** to check the status.
-
-Once all associated deals are confirmed closed, the order status will change to **Filled**, and the message **The deal is closed** will appear in the order details.
-
-Any remaining funds will be returned to your **Trading Wallet** after final settlement and applicable deductions. They will **not** be automatically returned to your Funding Account.
-
-{% hint style="info" %}
-The **Stop order** button is available only when the order has deals eligible to be stopped. If the button is not visible, refresh the order status. If you are still unable to close the order, contact support.
-{% endhint %}
+If the whole purchase is closing, its progress card shows **Closing purchase**. Once all its deals have closed, the card shows **Purchase closed** and **Payment History** shows **Filled**. After settlement and applicable deductions, any remaining funds return to your **Trading Wallet**. To see the refund, open **Spendable balance → Trading wallet → Activity**.

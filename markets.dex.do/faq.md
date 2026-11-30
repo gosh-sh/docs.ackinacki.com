@@ -1,143 +1,28 @@
 # FAQ
 
+## Buying inference
+
 <details>
 
-<summary><strong>Can I purchase access to a model through the web app without using an AI agent?</strong></summary>
+<summary><strong>What is markets.dex.do for?</strong></summary>
 
-Yes. You can complete the entire purchase process yourself on [markets.dex.do](https://markets.dex.do/): sign up, select a model, fund your Funding Account, and purchase access to the model. After that, you can [configure a Codex CLI](documentation/how-to-set-up-codex-cli.md) profile or [Codex Dekctop](documentation/how-to-set-up-codex-desktop.md) to use the purchased model.\
-No AI agent is required. [Learn more here](documentation/how-to-buy-ai-inference-on-dex.do.md)
+On markets.dex.do, you can buy access to an AI model to use in Codex CLI, Codex Desktop, or your own app. You choose a model, compare offers from sellers, and buy the number of tokens you need. After the purchase, you use an API key from markets.dex.do to send prompts to the model and receive its responses in your app.
 
 </details>
 
 <details>
 
-<summary><strong>How can I connect a wallet after signing in with Google if the funding section is not visible?</strong></summary>
+<summary><strong>Can I buy access to a model without an AI agent?</strong></summary>
 
-In the bottom-left corner of the screen, below the account menu, open the **Spendable balance** section or click the wallet icon.
-
-Then, go to **Funding account** and click **All Funding Accounts**. From there, you can connect your wallet and fund your Funding Account.
+Yes. Sign in to [markets.dex.do](https://markets.dex.do/), choose a model and an offer, fund your Funding Account, and place the order in the web app. For a walkthrough, see [How to Buy AI Inference on DEX.DO](documentation/how-to-buy-ai-inference-on-dex.do.md).
 
 </details>
 
 <details>
 
-<summary><strong>When transferring SHELL from Acki Nacki Wallet, I see a message saying that the contract is not deployed and has a <code>NonExist</code> status. Is this normal?</strong></summary>
+<summary><strong>How many tokens are in a tick?</strong></summary>
 
-**Yes, this is normal.** The `NonExist` status means that your Funding Account has not been deployed yet.
-
-To proceed with the transfer:
-
-1. Enter the amount of SHELL you want to transfer.
-2. **Do not enable** the automatic token conversion option if it is displayed.
-3. Click **Continue** to proceed with the transfer.
-
-</details>
-
-<details>
-
-<summary><strong>Does purchased inference have an expiration date?</strong></summary>
-
-Regular tick purchases have **no fixed expiration date**. You can use the purchased inference until the allocated amount is exhausted, as long as the deal remains open.
-
-Either the buyer or the seller can close the deal early. After final settlement, any remaining buyer funds are returned to their **Trading Wallet**. The seller receives the payment owed to them and the refundable portion of their bond.
-
-The final amounts depend on inference usage, fees, and any applicable deductions specified in the deal terms.
-
-</details>
-
-<details>
-
-<summary><strong>How can I start using inference after my first purchase in the web app?</strong></summary>
-
-After purchasing access to a model through the [markets.dex.do](https://markets.dex.do/) web app, you can configure it for use with [**Codex CLI**](documentation/how-to-set-up-codex-cli.md) or [**Codex Desktop**](documentation/how-to-set-up-codex-desktop.md).
-
-</details>
-
-<details>
-
-<summary><strong>When I go to gosh.ai, I'm prompted to create a Funding Account, even though I already have one. What should I do?</strong></summary>
-
-Make sure you're signed in to [gosh.ai](https://gosh.ai) with the same account you use on [markets.dex.do](https://markets.dex.do). If you're signed in with different accounts, your existing Funding Account will not be displayed.
-
-</details>
-
-<details>
-
-<summary><strong>Can I use multiple purchased models at the same time?</strong></summary>
-
-Yes, you can purchase access to multiple models and use them through [**Codex CLI**](documentation/how-to-set-up-codex-cli.md) or [**Codex Desktop**](documentation/how-to-set-up-codex-desktop.md).
-
-You can use:
-
-* **A shared API key** (**All current and future models )** — to access all purchased models, including future purchases.
-* **Separate API keys** — to access specific models individually.
-
-You can manage your keys in the **Inference API Keys** section in the left-hand menu.
-
-{% hint style="info" %}
-Purchasing access to the same model again will automatically close the current deal. Once the deal is settled, the remaining funds will be returned to your **Trading Wallet** in SHELL, minus any applicable deductions.\
-You can view it under **Spendable balance → Trading wallet → Activity**
-{% endhint %}
-
-</details>
-
-<details>
-
-<summary><strong>What is a Funding Account?</strong></summary>
-
-A **Funding Account** is a SHELL account used to pay for purchases on [markets.dex.do](https://markets.dex.do/). It is linked to your [**gosh.ai** ](https://gosh.ai/)account.
-
-You top up your Funding Account and select it as the payment source when purchasing model access on markets.dex.do.
-
-When you make a purchase, the required amount is deducted from your Funding Account. This includes the cost of the purchased inference, funding your Trading Wallet, and the wallet creation fee if it has not yet been created.
-
-You can create and use **multiple Funding Accounts**. To create an additional Funding Account, go to **gosh.ai** and click **Create Sub Account**.
-
-</details>
-
-<details>
-
-<summary><strong>What is a Trading Wallet?</strong></summary>
-
-A **Trading Wallet** is a wallet used to pay for inference on DEX.DO.
-
-It is automatically created when you purchase access to a model for the first time and is used for all your purchased models. It is funded from your **Funding Account**.
-
-The wallet has two separate balances:
-
-* **Trading Balance** — funds reserved for payments to inference sellers.
-* **Fuel Balance** — funds used to cover the wallet's blockchain transaction fees.
-
-</details>
-
-<details>
-
-<summary><strong>Can a buyer check whether the seller's gateway is publicly accessible before making a purchase?</strong></summary>
-
-No. The seller provides access details for their backend only after the purchase is completed.
-
-If the seller does not respond after the purchase, the buyer can close the order. To do this, go to **Orders** in the left-hand menu, open the relevant order, and click **Stop Order** at the bottom of the page.
-
-</details>
-
-<details>
-
-<summary><strong>What does the <code>On Hold</code> status mean? Can I use an order with this status?</strong></summary>
-
-**`On Hold`** means that the order is awaiting fulfillment or is still being processed. The order is not yet ready for use.
-
-Wait until the status changes to the green **Serving** status. Once it does, you can start sending requests to the model.
-
-</details>
-
-<details>
-
-<summary><strong>What happens to my unused tokens if I place another order for the same model?</strong></summary>
-
-A new order closes your current deal. Unused tokens don’t carry over. For example, if you have 2 million tokens left and buy another 5 million, you’ll have 5 million tokens available once the new deal starts. \
-Access to the model may pause briefly during the switch.
-
-After the previous deal settles, any remaining funds are returned to your Trading Wallet in SHELL, minus any applicable deductions.
+**One tick equals 1 million tokens.** When you buy inference, you choose the quantity and the maximum price per tick. For example, buying 5 million tokens at up to 2 SHELL per tick gives you an order budget of 10 SHELL before fees and the buyer bond.
 
 </details>
 
@@ -145,62 +30,198 @@ After the previous deal settles, any remaining funds are returned to your Tradin
 
 <summary><strong>What do the letters in the order book’s Type column mean?</strong></summary>
 
-The letters show which rules apply to an offer.&#x20;
+| Type | Meaning | Can I buy this offer? |
+| --- | --- | --- |
+| No letter | Regular limit order | Yes, in full or in part. |
+| **A** | All-or-none | Yes, if you buy the full amount in one deal. |
+| **P** | Post-only | Yes, once the offer appears in the order book. |
+| **T** | Trusted Execution Environment (TEE). The offer specifies a protected environment for inference. | Currently unavailable. |
+| **S** | Subscription | Currently unavailable. |
+| **?** | Unknown type. The dashboard cannot identify all the rules for this offer. | Unavailable. |
 
-{% hint style="info" %}
-When buying inference on **markets.dex.do**, you choose how many ticks to buy and the maximum price you’ll pay per tick.\
-**1 tick equals 1 million tokens.**
-{% endhint %}
-
-<table data-header-hidden data-search="false"><thead><tr><th width="108.5"></th><th width="266.60009765625"></th><th></th></tr></thead><tbody><tr><td>Type</td><td>Meaning</td><td>Can I buy this offer?</td></tr><tr><td>No letter</td><td><strong>Regular limit order.</strong> You can buy all or part of the listed amount.</td><td>Yes</td></tr><tr><td><strong>A</strong></td><td><strong>All-or-none.</strong> You must buy the full amount in one deal. For example, a 10-tick offer requires a 10-tick purchase.</td><td>Yes, in full</td></tr><tr><td><strong>P</strong></td><td><strong>Post-only.</strong> The seller placed the offer in the book to wait for a buyer. Once listed, it’s available to buy.</td><td>Yes</td></tr><tr><td><strong>T</strong></td><td><strong>Trusted Execution Environment (TEE).</strong> The offer specifies a protected environment for running inference.</td><td>Currently unavailable</td></tr><tr><td><strong>S</strong></td><td><strong>Subscription.</strong> The offer is for a subscription.</td><td>Currently unavailable</td></tr><tr><td><strong>?</strong></td><td><strong>Unknown type.</strong> The dashboard can’t identify all the rules for this offer.</td><td>Unavailable</td></tr></tbody></table>
-
-{% hint style="info" %}
-An offer can show more than one letter. \
-For example, **A P** means the seller posted the offer to the book and you must buy it in full.
-{% endhint %}
+An offer can show more than one letter. For example, **A P** on a 10-tick offer means the seller posted it to the book and you must buy all 10 ticks in one deal.
 
 </details>
+
+<details>
+
+<summary><strong>What are the taker fee reserve and the buyer bond?</strong></summary>
+
+The **taker fee reserve** covers the marketplace fee when you buy from an existing sell order. For an order budget of 20 SHELL, the 2.5% fee reserve is **0.5 SHELL**. Any unused reserve returns to your Trading Wallet when the deal settles.
+
+The **buyer bond** is a deposit equal to twice the price of one tick. At 2 SHELL per tick, the bond is **4 SHELL**. The full bond returns to your Trading Wallet under normal settlement. A dispute or breach of the deal terms can reduce the amount returned.
+
+</details>
+
+<details>
+
+<summary><strong>Can I test the seller’s connection before buying?</strong></summary>
+
+No. The seller’s connection details become available after purchase. Once the slot is **Ready**, you can [check the connection from Pools](documentation/how-to-buy-ai-inference-on-dex.do.md#how-do-i-check-the-connection-to-a-seller). If the seller stops responding, you can [stop the deal for that slot](documentation/how-to-buy-ai-inference-on-dex.do.md#how-can-a-buyer-close-an-order).
+
+</details>
+
+## Wallets and funding
+
+<details>
+
+<summary><strong>What’s the difference between a Funding Account and a Trading Wallet?</strong></summary>
+
+You add SHELL to your **Funding Account** and select it as the payment source when you buy a model. On your first purchase, DEX.DO creates your **Trading Wallet**. Your Funding Account covers the order, any required wallet top-up, and the one-time wallet setup fee.
+
+The same Trading Wallet pays for inference across your purchased models and receives any refunds after a deal settles. It keeps two balances.
+
+* **Trading balance** holds SHELL for payments to inference sellers.
+* **Fuel balance** covers blockchain transaction fees.
+
+Your Funding Account is linked to your gosh.ai account. To create another Funding Account, sign in to [gosh.ai](https://gosh.ai/) and click **Create Sub Account**.
+
+</details>
+
+<details>
+
+<summary><strong>Where can I connect my wallet after signing in with Google?</strong></summary>
+
+Open **Spendable balance** in the lower-left corner of the dashboard, or click the wallet icon. Under **Funding account**, click **All funding accounts** to connect your wallet and add funds.
+
+</details>
+
+<details>
+
+<summary><strong>Why is gosh.ai asking me to create a Funding Account when I already have one?</strong></summary>
+
+Check which account you used to sign in to markets.dex.do. Sign in to [gosh.ai](https://gosh.ai/) with that same account to see your existing Funding Account.
+
+</details>
+
+<details>
+
+<summary><strong>Why does Acki Nacki Wallet show <code>NonExist</code> when I send SHELL to my new Funding Account?</strong></summary>
+
+This is expected for a new Funding Account. DEX.DO deploys the account after it receives your deposit.
+
+1. Check that the recipient address and the full SHELL amount match those shown in **Deposit from Wallet**.
+2. If **Auto-convert to VMSHELL** appears, leave it unchecked.
+3. Click **Continue** to proceed with the transfer.
+
+</details>
+
+<details>
+
+<summary><strong>Where can I see my Trading Wallet transactions and refunds?</strong></summary>
+
+Open **Spendable balance** in the lower-left corner of the dashboard and click the **Trading wallet** balance. **Activity** shows recent transactions, including deposits, transfers, funds reserved for purchases, collateral, and refunds.
+
+For the full history, click **View full activity** and select the **Trading wallet** filter. Click a transaction to see its amount and details.
+
+**Confirmed** means the movement was recorded and the transaction succeeded. **Recorded** means the movement was recorded even though the transaction failed. Open the transaction and check **Execution** for its outcome (**Succeeded** or **Failed**).
+
+</details>
+
+## Order status, changes, and refunds
 
 <details>
 
 <summary><strong>What does my order status mean?</strong></summary>
 
-**Orders can have the following statuses:**
+Open **Payment History** and select your purchase to see its status and details.
 
-| Status              | What it means                                                                       |
-| ------------------- | ----------------------------------------------------------------------------------- |
-| **Payment pending** | Your payment is awaiting confirmation.                                              |
-| **Queued**          | Your purchase is waiting to be processed.                                           |
-| **Funding**         | The service is preparing funds in your Trading Wallet for the purchase.             |
-| **Processing**      | The service is setting up your deal.                                                |
-| **Serving**         | The model is ready to accept inference requests.                                    |
-| **Partially ready** | Some inference slots in your order are already accepting requests.                  |
-| **Updating**        | An inference slot is being updated.                                                 |
-| **On hold**         | Your order needs attention. Open the order to see the details.                      |
-| **Closing**         | The deal is being closed.                                                           |
-| **Filled**          | The order has ended. This status also appears when the deal is stopped or replaced. |
+| Status | What it means |
+| --- | --- |
+| **Payment pending** | Your payment is awaiting confirmation. |
+| **Queued** | Your purchase is waiting to be processed. |
+| **Funding** | The service is preparing funds in your Trading Wallet for the purchase. |
+| **Processing** | The service is setting up your deal. |
+| **Successfully paid** | Your purchase succeeded. Open **Pools** and expand the model to see which slots are ready to accept requests. |
+| **Partially ready** | Some inference slots in your order are already accepting requests. |
+| **Updating** | An inference slot is being updated. |
+| **On hold** | Your order needs attention. See [what to check](#my-order-is-on-hold-what-should-i-do). |
+| **Closing** | The deal is being closed. |
+| **Filled** | The order has ended. This status also appears when an order is stopped or replaced. |
+
+</details>
+
+<a id="my-order-is-on-hold-what-should-i-do"></a>
+
+<details>
+
+<summary><strong>My order is on hold. What should I do?</strong></summary>
+
+Open **Payment History** and select the purchase marked **On hold**. Check **Reason** or **Transfer reason** if shown, and follow the instructions in the panel. If you need help resolving the issue, contact the operator and include the **Request ID**.
 
 </details>
 
 <details>
 
-<summary><strong>What are the <code>taker fee reserve</code> and the <code>buyer bond</code>?</strong></summary>
+<summary><strong>Does purchased inference expire?</strong></summary>
 
-The **taker fee reserve** is the amount set aside to cover the marketplace fee. You’re the _taker_ when you buy from an existing sell order. \
-For example, the order budget is **20 SHELL**, so the 2.5% fee reserve is **0.5 SHELL**. \
-Any unused portion returns to your Trading Wallet when the deal settles.
+Regular tick purchases have **no fixed expiration date**. You can use the tokens while the deal is open, until you use up the purchased amount.
 
-The **buyer bond** is a security deposit held for the duration of the deal. It equals twice the price of one tick. At **2 SHELL per tick**, the bond is **4 SHELL**. The full bond returns to your Trading Wallet under normal settlement. A dispute or breach of the deal terms may result in deductions.
+Either you or the seller can close the deal early. At settlement, the seller receives the payment owed and the refundable part of their bond. Any remaining buyer funds return to your **Trading Wallet** after usage, fees, and any deductions under the deal terms.
+
+</details>
+
+<a id="what-happens-to-my-unused-tokens-if-i-buy-the-same-model-again"></a>
+
+<details>
+
+<summary><strong>What happens to my unused tokens if I buy the same model again?</strong></summary>
+
+A new order for the same model closes your current deal. Unused tokens do not carry over. If you have **2 million tokens left** and buy **5 million more**, you’ll have **5 million tokens** when the new deal starts. Access may pause briefly during the switch.
+
+After the previous deal settles, any remaining funds return to your **Trading Wallet** in SHELL, minus applicable deductions. You can find the refund under **Spendable balance → Trading wallet → Activity**.
+
+</details>
+
+## Using models and API keys
+
+<details>
+
+<summary><strong>How do I send my first request after buying a model?</strong></summary>
+
+1. Open **Inference keys**. Select **All current and future models** or the key for the model you bought, then click **Copy** next to the key.
+2. Use the key to configure [Codex CLI](documentation/how-to-set-up-codex-cli.md) or [Codex Desktop](documentation/how-to-set-up-codex-desktop.md).
+3. Open **Pools** and expand your model. Once at least one slot shows **Ready**, send a prompt from your configured client.
 
 </details>
 
 <details>
 
-<summary><strong>Where can I view my Trading Wallet transaction history?</strong></summary>
+<summary><strong>What does my slot status mean in Pools?</strong></summary>
 
-In the lower-left corner of the dashboard, open the **Spendable balance** menu, and click the balance in the **Trading wallet** section. Under **Activity**, you will see your recent transactions. To view the full history, click **View full activity** and select the **Trading wallet** filter.
+Each slot is a connection through which DEX.DO can send requests to a seller for your model. The count next to the model shows how many slots are ready. For example, **1/2 Ready** means you can already send requests through one of the two planned slots. Expand the model to see each slot’s status.
 
-The transaction history includes deposits, transfers, funds reserved for purchases, collateral, and refunds. Click any transaction to view its amount and details.
+| Slot status | What to do |
+| --- | --- |
+| **Pending** or **Starting** | The slot is waiting for setup or starting up. Wait for **Ready**. |
+| **Ready** | You can send requests to this model using an active API key with access to it. |
+| **Updating** | Wait for the update to finish. Other ready slots can still accept requests. |
+| **Exhausted** | The slot has used up its purchased inference. If you need more, check the available offers in **Markets**. |
+| **On hold** or **Unavailable** | Expand the slot’s model and check **Reason / next step** for the cause and any action to take. |
+| **Reconciliation required** | Contact the operator to check the existing deal. |
+| **Closing** or **Deal closed** | The deal for this slot is ending or has ended. Check your Trading Wallet for any funds returned after settlement. |
+
+**Seller status** shows the result of a separate connection test. For example, **Not tested** means the connection has yet to be tested. See [seller connection results](documentation/how-to-buy-ai-inference-on-dex.do.md#how-do-i-check-the-connection-to-a-seller).
+
+</details>
+
+<details>
+
+<summary><strong>My API key is active. Why can’t I use the model?</strong></summary>
+
+1. Open **Inference keys** and select the key your app uses. **Active** means the key can authorize requests. If it shows **Revoked**, configure your app with an active key.
+2. Under **Models**, check that the key includes the model you’re calling and that your app uses the exact model ID shown. If the model is missing, select a key that includes it or use **Edit models** to grant access.
+3. Check the status beside the model. **Ready** means a slot can accept requests. **No slot available** means the dashboard found no slot for this model. Check the purchase in **Payment History**. **Availability unknown** means the dashboard could not confirm the current state. Open **Pools** and refresh to check again.
+
+</details>
+
+<details>
+
+<summary><strong>Can I use multiple purchased models with one API key?</strong></summary>
+
+Yes. In **Inference keys**, select **All current and future models** for a shared key that covers your current and future model purchases. For access to just one model, select that model’s key. Both options work with Codex CLI and Codex Desktop.
+
+If you already have an order for the model you’re buying, see [what happens when you buy the same model again](#what-happens-to-my-unused-tokens-if-i-buy-the-same-model-again).
 
 </details>
 
@@ -208,39 +229,32 @@ The transaction history includes deposits, transfers, funds reserved for purchas
 
 <summary><strong>Where can I check my token usage and remaining SHELL?</strong></summary>
 
-Open **Inference keys** in the dashboard, select an active API key, and scroll down to the **Usage** section.
+Open **Inference keys**, select an active API key, and scroll to **Usage**.
 
-* **Remaining** — SHELL available for inference requests.
-* **Total tokens** also includes tokens read from and written to the cache.
-* **Cost** — SHELL spent over the selected period.
+* **Remaining** shows the SHELL available for inference requests.
+* **Total tokens** includes tokens read from and written to the cache.
+* **Cost** shows the SHELL spent over the selected period.
 
-You can view the number of requests, token usage, and costs for today, all time, by model, or by day.
-
-To update the statistics, click **Refresh**.
+You can view requests, tokens, and costs for today or for all time, and see a breakdown by model or day. Click **Refresh** to update the statistics.
 
 </details>
 
 <details>
 
-<summary><strong>How can I check my connection to a Seller?</strong></summary>
+<summary><strong>How can I check my connection to the seller?</strong></summary>
 
-Go to **Pools**, expand the relevant model, and click **Connection details** under **Seller status**. Then click **Test connection**.
+Open **Pools**, expand your model, and click **Connection details** under **Seller status**. **Last checked** shows when the last test finished. A result of **OK** means the model responded successfully.
 
-The slot must be **Ready** and have an active deal. The test may take up to five minutes and consumes purchased tokens.
-
-If the result is **OK**, the connection is working. If the test fails, see the **Seller connection** window for details.
+To run another test, the slot must be **Ready** and have an active deal. Click **Test connection**. The test uses purchased tokens and can take up to five minutes. If it fails, check the **Seller connection** window for details.
 
 </details>
 
 <details>
 
-<summary><strong>How can I give my app’s users access to models on markets.dex.do?</strong></summary>
+<summary><strong>How can I give my app’s users access to purchased models?</strong></summary>
 
-Store your API key on your backend. Set up a proxy that checks each user’s permissions, forwards authorized requests to markets.dex.do using your API key, and returns the model’s response to your app. Users sign in through your app, and the API key stays on your server.
+Keep your API key on your backend. Have users sign in to your app, then use a backend proxy to check each user’s permissions, forward authorized requests to markets.dex.do with your key, and return the model’s response.
 
-{% hint style="info" %}
-By default, each model slot supports **up to two concurrent requests**. \
-All users whose requests go through the same slot share this limit. Idle sessions do not count toward it. A streaming request occupies one spot until the response ends.
-{% endhint %}
+By default, each model slot supports **up to two concurrent requests** across all users sharing that slot. A streaming request uses one of those spots until its response ends. Idle sessions do not count toward the limit.
 
 </details>
