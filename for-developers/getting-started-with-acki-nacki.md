@@ -61,7 +61,7 @@ This opens the door to new UX possibilities: free onboarding, subsidized interac
 
 ### ⚙️ Smart Contract Development
 
-Smart contracts on Acki Nacki are written in **Solidity**. If you’re familiar with Ethereum development, you’ll feel right at home.
+For new contracts, use Rust with the AVM SDK. For contracts that run on TVM, use Solidity and follow the guide below.
 
 🔗Check out our Solidity-based contract development [guide](https://dev.ackinacki.com/dapp-id-full-guide-creation-fees-centralized-replenishment#prepare-contract-source-code).
 
