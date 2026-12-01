@@ -155,7 +155,7 @@ Open **Payment History** and select your purchase to see its status and details.
 
 <summary><strong>My order is on hold. What should I do?</strong></summary>
 
-Open **Payment History** and select the purchase marked **On hold**. Check **Reason** or **Transfer reason** if shown, and follow the instructions in the panel. If you need help resolving the issue, contact the operator and include the **Request ID**.
+Open **Payment History** and select the purchase marked **On hold**. Check **Reason** or **Transfer reason** if shown, and follow the instructions in the panel. If you need help resolving the issue, contact [support](https://t.me/dexdo_ai/3477) and include the **Request ID**.
 
 </details>
 
@@ -206,7 +206,7 @@ Each slot is a connection through which DEX.DO can send requests to a seller for
 | **Updating** | Wait for the update to finish. Other ready slots can still accept requests. |
 | **Exhausted** | The slot has used up its purchased inference. If you need more, check the available offers in **Markets**. |
 | **On hold** or **Unavailable** | Expand the slot’s model and check **Reason / next step** for the cause and any action to take. |
-| **Reconciliation required** | Contact the operator to check the existing deal. |
+| **Reconciliation required** | Contact [support](https://t.me/dexdo_ai/3477) to check the existing deal. |
 | **Closing** or **Deal closed** | The deal for this slot is ending or has ended. Check your Trading Wallet for any funds returned after settlement. |
 
 **Seller status** shows the result of a separate connection test. For example, **Not tested** means the connection has yet to be tested. See [seller connection results](documentation/how-to-buy-ai-inference-on-dex.do.md#how-do-i-check-the-connection-to-a-seller).

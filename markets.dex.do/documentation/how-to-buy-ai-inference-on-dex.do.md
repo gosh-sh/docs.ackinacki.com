@@ -269,7 +269,7 @@ You can view the result or run another test from the **Pools** page.
 **Refresh** reloads the displayed status without sending a request to the model or consuming tokens.
 {% endhint %}
 
-## How can a buyer close an order?
+## How can a buyer close a slot?
 
 If a seller stops responding, you can stop the deal for the affected slot.
 
