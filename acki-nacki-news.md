@@ -5,22 +5,67 @@ hidden: true
 
 # Acki Nacki News
 
+## Update - 04.12.26
+
+### Network
+
+🔐 **Acki Nacki is accelerating its transition to post-quantum cryptography.** The roadmap covers consensus, user wallets and network security. Falcon signatures and Aerie’s compact proofs aim to preserve speed, scalability and verifiable finality without additional consensus rounds. The full transition is targeted for **Q1 2027**, subject to successful validation. An emergency plan targets migrating consensus authentication and user wallets **within one week** if a critical cryptographic vulnerability emerges.
+
+Read more in [Mitja’s post](https://x.com/Futurizt/status/2128809824422961395)
+
+🛠 **New Shellnet.** The test network lets you test how AVM contracts process messages in batches. An open minter provides `NACKL`, `SHELL` and `eccUSDC` for testing, while GraphQL gives access to AVM contracts data,  events and proofs of their inclusion in a block.
+
+[**AVM SDK 0.6.8 is out**](https://github.com/gosh-sh/avm-sdk/releases/tag/avm-dev-11451d4a83c8-sdk-072352bac1c6)
+
+**Improved cross-DApp interaction:** the **Revenue Hub** and **Vesting Streams** examples now correctly handle components deployed in different DAPPs. To apply the fix, rebuild the example contracts and pass the components’ full addresses during initialization and binding. The SDK is compatible with the current `Shellnet` version and its next update.
+
+🔗 Release notes: [0.6.8](https://github.com/gosh-sh/avm-sdk/blob/main/docs/release-notes.md#avm-sdk-068)
+
+### DEX.DO
+
+Over **342 billion tokens** have been sold in the past 30 days!
+
+[**markets.dex.do**](https://markets.dex.do) **improvements** — the inference purchase panel now shows a clearer payment breakdown between the Trading Wallet and Funding Account, and preserves your inputs when the screen size changes. Trade history now has **Recent trades / My trades** tabs. If a refresh fails, the interface retains the latest available data and warns that it is outdated. The mobile layout has also been improved.
+
+### Bridge
+
+**Acki Nacki Bridge v0.10.0 is live**
+
+The bridge has been restarted on version 0.10.0. Here is what's new:
+
+* **NACKL crosses the bridge.** Deposit and withdraw NACKL just like USDC; pick the token with `--token usdc|nackl`.
+* **Simpler limits.** The per-transfer limit is gone. Instead there is a cap on the USDC the bridge holds and a daily withdrawal limit on both sides. A transfer over the limit is refused, never left waiting in a queue.
+* **Automatic payouts.** Burn your tokens on Acki Nacki, and the relayer proves the burn and pays you out on Arbitrum without any extra steps from you.
+* **Sturdier Ethereum light client.** It now rejects outdated validator committees, and if it falls behind it can be restored from a trusted checkpoint instead of staying stuck.
+
+**Security.** We ran a final audit round with more capable AI models against details specifications. It surfaced a number of additional issues, and we are now working through them.
+
+🔗 Full [changelog](https://github.com/gosh-sh/bridge/releases/tag/v0.10.0)
+
+### Popit Music
+
+❄️ **Winter Update**\
+\
+The biggest Popit Music update of the season: sing over any track, a winter sound pack, a big video update with animated backgrounds and new editor tools, and also… ta-daaa — New Year’s contest, **POPIT SECRET SANTA**, is launching soon!🧑‍🎄
+
+### Community
+
+**The 0xDEAD BEATS prizes**\
+\
+The winners of [**The 0xDEAD BEATS**](https://popit.music/contests/beats) will receive their prizes when the new Popit Music winter contest launches. ❄️
+
 ## Update - 27.11.26
 
 ### Network
 
-**🚀 AVM Comes to Shellnet**.\
-Shellnet launches today with AVM support.
+🌐 Network — AVM comes to Shellnet 🚀
 
-[**AVM SDK 0.6.6 is out**](https://github.com/gosh-sh/avm-sdk/releases)
-
-* A contract can query internal events from any account in any DApp. The sender specifies the account and event class in an internal message, and the recipient reads the result. Enable `event-rings` at build time to read and write internal events.
-* The account data limit has increased **from 1 MiB to 4 MiB**. Accounts remain callable even at the data limit. Long message queues are processed in batches across subsequent blocks.
-* If an internal message does not unfreeze the account, the runtime rejects it before running WASM and charges **3 million FUEL**. Funds sent to a frozen account through a callback or an automatic refund are burned.
-
-**When upgrading**, use the 0.6.6 tools and profile together, and initialize your local test environment with fresh state. Rebuilding a contract changes its code hash.
-
-🔗 Release notes: [0.6.6](https://github.com/gosh-sh/avm-sdk/releases/tag/avm-dev-73418ea9bfba-sdk-21509f7d32ce)
+AVM SDK 0.6.6 raised the account data limit from 1 MiB to 4 MiB. Contracts with `event-rings` enabled can read internal events from accounts in any DAPP when the node supports this feature.\
+\
+AVM SDK 0.6.7 added a Shellnet quickstart script that lets you get test SHELL, deploy and call a wallet contract, and then read the account’s state. You can also use a Block Manager to query account data and events and verify that a deployed account is active with the expected code hash.\
+\
+[AVM SDK release notes](https://github.com/gosh-sh/avm-sdk/releases)\
+[Shellnet quickstart](https://github.com/gosh-sh/avm-sdk/blob/main/docs/network.md#shellnet)
 
 ### DEX.DO
 
@@ -56,7 +101,7 @@ The Acki Nacki Wallet build with bridge support is now on TestFlight and undergo
 * **0.6.2** — On nodes supporting `avm.precompile`, contracts can now compute `BLAKE3` and `SHA-256` hashes and verify `Ed25519` signatures. In the signature verification example, this reduced the WASM size by almost three times.
 * **0.6.3** — The local stand now returns unused FUEL reserves to the sender as SHELL through callbacks and reports contract errors in the same way as a network node.
 * **0.6.4** — After rebuilding and redeploying, contracts consume less FUEL when processing large inputs. Callback handlers can receive more data within the same budget.
-* **0.6.5** — The local stand and examples now follow the network's DAPP deployment rules. An external deploy creates the first contract of a new DAPP, while additional contracts within that DAPP must be deployed internally. \
+* **0.6.5** — The local stand and examples now follow the network's DAPP deployment rules. An external deploy creates the first contract of a new DAPP, while additional contracts within that DAPP must be deployed internally.\
   \
   **When upgrading, create fresh local stand state.**\
   🔗 Release notes: [0.6.2](https://github.com/gosh-sh/avm-sdk/blob/main/docs/release-notes.md#avm-sdk-062) · [0.6.3](https://github.com/gosh-sh/avm-sdk/blob/main/docs/release-notes.md#avm-sdk-063) · [0.6.4](https://github.com/gosh-sh/avm-sdk/blob/main/docs/release-notes.md#avm-sdk-064) · [0.6.5](https://github.com/gosh-sh/avm-sdk/blob/main/docs/release-notes.md#avm-sdk-065)
@@ -83,17 +128,17 @@ Work on NACKL support is nearly complete. Integration of deposits and withdrawal
 
 The latest updates include:
 
-* **a new notifications page**, also in the desktop sidebar, with every kind on by default and contest news of your own;&#x20;
-* **Popit in your Telegram chats** — add [@PopitMusic\_Bot](https://t.me/PopitMusic_Bot) to a group or channel for daily top tracks, popular playlists, charts, and contest leaders three times a day during a contest;&#x20;
-* **Popular Playlists** on Discover and a full playlists chart;&#x20;
-* **Free pictures for everyone** in the new Free mode — gallery pictures, covers and avatars with no tokens; a bigger video studio with 16:9 or a Short per video, as many videos per track as you like, previews and delete with Undo;&#x20;
-* and the **Festive Vibe** winter look with snow on the player.&#x20;
+* **a new notifications page**, also in the desktop sidebar, with every kind on by default and contest news of your own;
+* **Popit in your Telegram chats** — add [@PopitMusic\_Bot](https://t.me/PopitMusic_Bot) to a group or channel for daily top tracks, popular playlists, charts, and contest leaders three times a day during a contest;
+* **Popular Playlists** on Discover and a full playlists chart;
+* **Free pictures for everyone** in the new Free mode — gallery pictures, covers and avatars with no tokens; a bigger video studio with 16:9 or a Short per video, as many videos per track as you like, previews and delete with Undo;
+* and the **Festive Vibe** winter look with snow on the player.
 
 Read in [details](https://t.me/+KxyJvc4PzaM2YjVi)
 
 ### Community
 
-🎵 **The second Popit Music contest, 0xDEAD BEATS, is still ongoing!** \
+🎵 **The second Popit Music contest, 0xDEAD BEATS, is still ongoing!**\
 Hurry up and join! Participation is open to logged-in users with at least 6 published tracks. No subscription is required. Compete for subscriptions and NACKL prizes!
 
 🔗 [Contest details](https://popit.music/contests/beats?utm_source=chatgpt.com)
