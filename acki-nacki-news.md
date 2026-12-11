@@ -5,6 +5,45 @@ hidden: true
 
 # Acki Nacki News
 
+## Update - 11.12.26
+
+### Network
+
+The team worked on the native bridge between TVM and AVM, continued optimization work, and explored how to migrate the node to post-quantum cryptography if needed.
+
+⚙️ **AVM SDK**
+
+**versions** [**0.6.9 - 0.7.2**](https://github.com/gosh-sh/avm-sdk/releases) **are out!**
+
+Developers can now test `AccountBatch` contracts on the local stand with the same per-call FUEL limit as on Shellnet. Upgrading the stand from 0.6.8 requires a fresh local state and contract redeployment. Contracts can burn tokens from their own balance, and authorized minters can mint and burn in a single call by enabling `mint-burn`. Burning is available for local testing and is slated for the next Shellnet release. The updates also restore 0.7.0 code hashes for mint-only and burn-only contracts built with the same inputs and return leftover funds to the parent contract after a failed child initialization, minus the initialization fee.
+
+🔗 [Release notes](https://github.com/gosh-sh/avm-sdk/blob/main/docs/release-notes.md)
+
+### DEX.DO
+
+📣 **DEX.DO has a new X account!** \
+Follow [@dexdoai](https://x.com/dexdoai) for the latest news and updates.
+
+**DEXDO CLI** [**v0.15.0**](https://github.com/gosh-sh/dexdo-cli/releases) **is out.** Paid deals now resume automatically after temporary blockchain connectivity issues. Previously recorded usage is preserved, and buyers do not need to create a new deal. Model verification now considers up to four reference responses, so differences in wording are less likely to trigger false model substitution disputes.\
+🔗 [Release notes](https://github.com/gosh-sh/dexdo-cli/releases/tag/v0.15.0)
+
+[**Markets.dex.do**](https://markets.dex.dohttps/markets.dex.do) Inference queue processing was improved, PostgreSQL load was reduced, and _Usage_ reports now use precomputed totals. The DEXDO CLI and diagnostic tools were updated, and the video proxy configuration for Magi‑2 was prepared. \
+The _Documentation_ section now includes an [**Integrate the API**](https://markets.dex.do/docs/articles/buyer-integration) guide for connecting purchased models to your service or client. The order type tooltip in the order book has been updated. Dates in the _Trading Wallet_, _Pools_, and _Inference API keys_ cards now display the month name and use 24-hour time in the user’s time zone.
+
+### Bridge
+
+Several security audit issues were resolved. The team also researched the implications of post-quantum cryptography for the bridge and explored possible migration paths.
+
+### Community
+
+🎅 **Popit Music has launched a new contest — Secret Popit Santa**☃&#xFE0F;**!**
+
+Create a festive track and keep your identity secret until Christmas! Nine winners will share **26,775 NACKL**. Open to everyone with 6 published tracks — no subscription needed.
+
+Entries close **December 23 at 23:59 UTC**. Creators and winners will be revealed on **December 25**.
+
+[Details and entry](https://popit.music/contests/secret-santa)
+
 ## Update - 04.12.26
 
 ### Network
