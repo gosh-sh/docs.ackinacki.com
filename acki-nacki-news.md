@@ -5,6 +5,40 @@ hidden: true
 
 # Acki Nacki News
 
+## Update - 18.12.26
+
+### Network
+
+[**Shellnet**](https://shellnet.ackinacki.org/) **Restarted**
+
+Shellnet has been updated with a bidirectional TVM ↔ AVM bridge, token burning by AVM contracts, and an expanded GraphQL API. The update also strengthens Block Keeper staking security and improves network stability. Shellnet now supports [DEX.DO 2.0](https://github.com/gosh-sh/dex-do-2.0).
+
+⚙️ **AVM SDK**
+
+**0.7.3 — Reliable refusal callbacks in local testing**\
+Fixed callback delivery when a frozen account refuses a message in the local stand. Refusal callbacks now retain their prepaid FUEL and execute without aborting the enclosing call with `InvalidFuelFee`, improving the testing of message refusal scenarios relevant to DEX.DO 2.0.
+
+[Release notes](https://github.com/gosh-sh/avm-sdk/blob/main/docs/release-notes.md#avm-sdk-073)
+
+**0.7.4 — Rust libraries for off-chain applications**\
+Introduced Rust host libraries to submit signed external messages, track their status, verify AVM block parts against their commitments, and decode events and messages. DEX.DO 2.0 already uses these libraries for blockchain event verification and network communication.
+
+[Release notes](https://github.com/gosh-sh/avm-sdk/blob/main/docs/release-notes.md#avm-sdk-074)
+
+### DEX.DO
+
+[**DEX.DO 2.0**](https://github.com/gosh-sh/dex-do-2.0) **published**
+
+The TEE attestation verifier, deployment module, and marketplace smart contracts are now open source. The contracts are written in Rust, compiled to WebAssembly, and built with the [AVM SDK](https://github.com/gosh-sh/avm-sdk). Next, DEX.DO 2.0 will be tested on Shellnet.\
+\
+Added the [gpt-Astra 6.3 model](https://markets.dex.do/market#net=mainnet\&market=0%3Ac7c6365bca9dbb483308fd2a67f6200b25992691d69e0ad482eaf4e968e73682), improved load balancing, and introduced filtering of incoming requests for prohibited categories.
+
+### Bridge
+
+Work continues on fixing vulnerabilities identified by AI models. The bridge will launch once all identified vulnerabilities have been fixed and rechecked.
+
+To reduce the attack surface, the bridge will operate only in TVM, and the first version will not support TIP3 tokens. TIP3 USDC received from contests must be exchanged for eccUSDC through the Exchanger contract before being sent to the bridge for withdrawal.
+
 ## Update - 11.12.26
 
 ### Network

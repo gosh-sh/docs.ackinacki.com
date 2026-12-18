@@ -77,6 +77,10 @@
 
 ## markets.dex.do
 
+```yaml
+hidden: true
+```
+
 * [Documentation](markets.dex.do/documentation/README.md)
   * [How to Buy AI Inference on DEX.DO](markets.dex.do/documentation/how-to-buy-ai-inference-on-dex.do.md)
   * [How to Set Up Codex CLI](markets.dex.do/documentation/how-to-set-up-codex-cli.md)
