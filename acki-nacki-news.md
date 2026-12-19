@@ -29,7 +29,7 @@ Introduced Rust host libraries to submit signed external messages, track their s
 
 [**DEX.DO 2.0**](https://github.com/gosh-sh/dex-do-2.0) **published**
 
-The TEE attestation verifier, deployment module, and marketplace smart contracts are now open source. The contracts are written in Rust, compiled to WebAssembly, and built with the [AVM SDK](https://github.com/gosh-sh/avm-sdk). Next, DEX.DO 2.0 will be tested on Shellnet.\
+The TEE attestation verifier, deployment module, and marketplace smart contracts are now open source. The contracts are written in Rust, compiled to WebAssembly, and built with the [AVM SDK](https://github.com/gosh-sh/avm-sdk). Next, DEX.DO 2.0 will be tested on Shellnet. More details will follow in a separate announcement.\
 \
 Added the [gpt-Astra 6.3 model](https://markets.dex.do/market#net=mainnet\&market=0%3Ac7c6365bca9dbb483308fd2a67f6200b25992691d69e0ad482eaf4e968e73682), improved load balancing, and introduced filtering of incoming requests for prohibited categories.
 
