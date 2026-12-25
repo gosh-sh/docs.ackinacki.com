@@ -5,6 +5,43 @@ hidden: true
 
 # Acki Nacki News
 
+## Update - 25.12.26
+
+### Network
+
+The new **TEE mining system is live on Shellnet**. AVM is undergoing **formal verification**, and preparations for its **mainnet release are underway**. Work is underway on **external message handling under heavy load.** When the queue is full, the node will notify the sender immediately so they can retry later. Some queue slots will be reserved for high-priority messages so the node can still accept them during spikes in low-priority traffic. The fix will be available once the network has been updated to the new release.
+
+⚙️ **AVM SDK**
+
+**AVM SDK 0.7.5–0.7.7 released.** \
+Version [0.7.5](https://github.com/gosh-sh/avm-sdk/releases/tag/avm-dev-7df503c0d9af-sdk-9e56dad96f38) added HTTPS support for network commands, improved message status checks, and fixed the FUEL reserve calculation in the local test environment. Versions [0.7.6](https://github.com/gosh-sh/avm-sdk/releases/tag/avm-dev-7df503c0d9af-sdk-558110475261) and [0.7.7](https://github.com/gosh-sh/avm-sdk/releases/tag/avm-dev-7df503c0d9af-sdk-da280e8cb8c6) added documentation and ABIs for transferring SHELL between TVM and AVM and obtaining test NACKL, SHELL, and eccUSDC on Shellnet.\
+\
+🔗 [Release notes](https://github.com/gosh-sh/avm-sdk/blob/main/docs/release-notes.md)
+
+### DEX.DO
+
+[**DexDo 2.0**](https://github.com/gosh-sh/dex-do-2.0)\
+Participants in the public Shellnet test market can now buy AI inference, connect Codex CLI and Claude Code, rent isolated computing environments, and run a TEE Miner. The update adds NACKL mining support, voting on provider admission, and hardware attestation checks for AMD, Intel, and AWS. It also improves recovery for interrupted purchases. Setup [guides](https://github.com/gosh-sh/dex-do-2.0/blob/main/README.md) are available for testers.
+
+**DEX.DO CLI v1 support ends ahead of the v2 mainnet launch.** \
+Support for CLI v1 has ended, and all open issues in its GitHub repository will be closed as “not planned.” DEX.DO v2 incorporates most of the community’s suggestions and is set to launch on mainnet alongside AVM. Season 2 of the Points & Rewards Program will end when DEX.DO migrates to v2, and Season 3 will begin at launch. Points withdrawals will soon be available on [markets.dex.do](https://markets.dex.do/), where community feedback is still welcome.
+
+### Popit Music
+
+🎅 **Popit Music got a new Holiday update**: the Secret Santa contest is extended — entries are open **until Jan 3, 23:59 UTC**, names and winners are revealed on Jan 5 (9 winners, up to **8,650 NACKL**). 🎤 **Vocal remix** is now optimized for smartphones, records your take with its effects, lets you re-record any part and shows karaoke lyrics over the festive firs.\
+\
+🎄 Open [Popit Music](https://popit.music/)  or read update in [details](https://t.me/+KxyJvc4PzaM2YjVi)
+
+### Community
+
+**Major Acki Nacki bot update, new mining, and airdrop**
+
+Every [DEX.DO model](https://markets.dex.do/) is now available right inside the [Acki Nacki bot](https://t.me/ackinacki_bot). Pick a model, ask, get your answer — without leaving Telegram.
+
+Acki Nacki announced that it is preparing for listing, transitioning to **TEE mining**, shutting down mining in Bee Engine, and launching an airdrop program. TEE miners can be preordered at **20% off** until TEE mining goes live.
+
+Users earn Airdrop Points when they pay for AI responses in the bot. They earn **double points** until TEE mining goes live. At the end of each season leading up to listing, the points each participant has earned determine their share of the NACKL distributed from the airdrop pool.
+
 ## Update - 18.12.26
 
 ### Network
