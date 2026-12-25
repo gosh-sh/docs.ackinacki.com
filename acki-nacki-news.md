@@ -24,7 +24,11 @@ Version [0.7.5](https://github.com/gosh-sh/avm-sdk/releases/tag/avm-dev-7df503c0
 Participants in the public Shellnet test market can now buy AI inference, connect Codex CLI and Claude Code, rent isolated computing environments, and run a TEE Miner. The update adds NACKL mining support, voting on provider admission, and hardware attestation checks for AMD, Intel, and AWS. It also improves recovery for interrupted purchases. Setup [guides](https://github.com/gosh-sh/dex-do-2.0/blob/main/README.md) are available for testers.
 
 **DEX.DO CLI v1 support ends ahead of the v2 mainnet launch.** \
-Support for CLI v1 has ended, and all open issues in its GitHub repository will be closed as “not planned.” DEX.DO v2 incorporates most of the community’s suggestions and is set to launch on mainnet alongside AVM. Season 2 of the Points & Rewards Program will end when DEX.DO migrates to v2, and Season 3 will begin at launch. Points withdrawals will soon be available on [markets.dex.do](https://markets.dex.do/), where community feedback is still welcome.
+Support for CLI v1 has ended, and all open issues in its GitHub repository will be closed as “not planned.” DEX.DO v2 incorporates most of the community’s suggestions and is set to launch on mainnet alongside AVM. \
+\
+**Season 2 of the Points & Rewards Program** will end with the transition to DEX.DO v2, and **Season 3** will begin at launch. Points withdrawals are now available on markets.dex.do under **Spendable balance → Trading Wallet**.
+
+Community feedback on markets.dex.do is still welcome.
 
 ### Popit Music
 
